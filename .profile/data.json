@@ -1,13 +1,13 @@
 {
- "key": "cd2c89d6",
- "stars": 7,
+ "key": "1b6f472d",
+ "stars": 8,
  "contributions": 203,
  "repos": 13,
  "followers": 1,
  "languages": [
   [
    "JavaScript",
-   2944185
+   2993450
   ],
   [
    "CSS",
@@ -103,7 +103,7 @@
   ],
   [
    {
-    "c": 3,
+    "c": 5,
     "day": 29,
     "today": true
    },
@@ -126,7 +126,7 @@
    "url": "https://github.com/octomood/tiktok-octo",
    "text": "TikTok octo — неофициальный десктоп-клиент TikTok на Electron: официальный сайт в нативном окне, без API и парсинга. • Unofficial TikTok desktop shell for Linux, Windows & macOS — the real site in a native window, no API, no scraping.",
    "fork": false,
-   "stars": 6,
+   "stars": 7,
    "language": "JavaScript",
    "topics": [
     "custom-titlebar",
